@@ -622,7 +622,7 @@ A: No, all operations are sync. Bukkit doesn't allow async entity/world modifica
 
 ## See Also
 
-- [Project Architecture](project-architecture.md) - Code structure and design
-- [Building from Source](building-from-source.md) - Compile with API access
-- [Contributing Guide](../CONTRIBUTING.md) - Contribute to the API
-- [Multi-Version Support](multi-version-support.md) - Version adapter details
+- [Project Architecture](project-architecture) - Code structure and design
+- [Building from Source](building-from-source) - Compile with API access
+- [Contributing Guide](../CONTRIBUTING) - Contribute to the API
+- [Multi-Version Support](multi-version-support) - Version adapter details
