@@ -340,6 +340,6 @@ Changes take effect immediately without server restart.
 
 ## Next Steps
 
-- Set up [Commands & Permissions](commands-permissions.md)
-- Learn about [Block vs Entity Damage](block-entity-damage.md)
-- Configure [WorldGuard Integration](worldguard.md)
+- Set up [Commands & Permissions](commands-permissions)
+- Learn about [Block vs Entity Damage](block-entity-damage)
+- Configure [WorldGuard Integration](worldguard)
