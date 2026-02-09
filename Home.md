@@ -50,6 +50,7 @@ Need help? Check these resources:
 2. Check [Troubleshooting](troubleshooting.md)
 3. Search [existing issues](https://github.com/nando123412/ThrowableFireballs-/issues)
 4. Open a [new issue](https://github.com/nando123412/ThrowableFireballs-/issues/new)
+5. Join my [discord](https://discord.gg/cgXnX8qMy4)
 
 ## License
 
