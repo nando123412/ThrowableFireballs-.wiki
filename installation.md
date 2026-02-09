@@ -182,7 +182,7 @@ No config changes required - fully backward compatible!
 
 ## Next Steps
 
-- Read [Configuration Guide](configuration.md)
-- Set up [Commands & Permissions](commands-permissions.md)
-- Understand [Block vs Entity Damage](block-entity-damage.md)
-- Check [FAQ](faq.md) for common questions
+- Read [Configuration Guide](configuration)
+- Set up [Commands & Permissions](commands-permissions)
+- Understand [Block vs Entity Damage](block-entity-damage)
+- Check [FAQ](faq) for common questions
