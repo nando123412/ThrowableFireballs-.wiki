@@ -109,8 +109,8 @@ Players can now throw fireballs by right-clicking with fire charges!
 
 ## Need Help?
 
-- Check [FAQ](faq.md)
-- Read [Full Documentation](README.md)
+- Check [FAQ](faq)
+- Read [Full Documentation](README)
 - Open an [issue on GitHub](https://github.com/nando123412/ThrowableFireballs-/issues)
 
 ---
