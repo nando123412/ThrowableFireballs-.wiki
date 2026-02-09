@@ -274,6 +274,6 @@ All work identically.
 
 ## Next Steps
 
-- Configure [Block vs Entity Damage](block-entity-damage.md)
-- Set up [Per-Player Settings](per-player-settings.md)
-- Learn [WorldGuard Integration](worldguard.md)
+- Configure [Block vs Entity Damage](block-entity-damage)
+- Set up [Per-Player Settings](per-player-settings)
+- Learn [WorldGuard Integration](worldguard)
