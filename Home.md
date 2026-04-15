@@ -34,7 +34,7 @@ Welcome to the complete documentation for ThrowableFireballs plugin!
 - **GitHub Repository**: [nando123412/ThrowableFireballs](https://github.com/nando123412/ThrowableFireballs-)
 - **Issue Tracker**: [Report a bug](https://github.com/nando123412/ThrowableFireballs-/issues)
 - **Releases**: [Download latest version](https://github.com/nando123412/ThrowableFireballs-/releases)
-- Modrinth (Coming soon!)
+- **Modrinth** [Download](https://modrinth.com/plugin/throwablefireballsplus)
 
 ## Version Information
 
